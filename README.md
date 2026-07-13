@@ -1,6 +1,6 @@
-# Statistics-coursework-
+# Statistics-1-coursework-
 
-STATISTICS COURSEWORK - IITM MADRAS(Bachelors of Science in DS with specialization in AI and ML)
+STATISTICS COURSEWORK - IITM MADRAS
 
 This repository contains statistics related coursework and practice exercises completed as part of my course at IIT Madras .
 
