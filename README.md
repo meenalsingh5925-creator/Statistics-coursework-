@@ -1,4 +1,4 @@
-# Statistics-1-coursework-
+# Statistics-1-coursework
 
 STATISTICS COURSEWORK - IITM MADRAS
 
