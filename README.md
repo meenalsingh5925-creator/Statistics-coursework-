@@ -1,6 +1,6 @@
 # 📊 Statistics 1 – Coursework & Practical Activities
 
-A collection of practical statistical activities completed as part of the **BS in Data Science and Applications at IIT Madras**.
+A collection of practical statistical activities completed as part of the **BS at IIT Madras**.
 
 This repository documents my learning and application of statistical concepts through real-world datasets, spreadsheet-based analysis, probability calculations, and statistical modelling.
 
@@ -111,6 +111,7 @@ Through these activities, I developed a practical understanding of statistical c
 **Course:** Statistics 1  
 **Institution:** IIT Madras  
 **Created by:** Meenal Singh
+
 **Project:-** https://sites.google.com/view/meenalsingh/home
 
 
